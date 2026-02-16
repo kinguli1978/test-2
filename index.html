@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poker Coach - Learn Texas Hold'em</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Poker Coach</h1>
+    <p class="subtitle">Learn Texas Hold'em Poker</p>
+    <nav>
+      <button class="nav-btn active" data-section="learn">Hand Rankings</button>
+      <button class="nav-btn" data-section="quiz">Quiz</button>
+      <button class="nav-btn" data-section="rules">Game Rules</button>
+      <button class="nav-btn" data-section="strategy">Strategy Tips</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hand Rankings Section -->
+    <section id="learn" class="section active">
+      <h2>Hand Rankings (Best to Worst)</h2>
+      <p class="section-desc">Learn the 10 possible hand rankings in Texas Hold'em. Click any hand to see an example.</p>
+      <div id="hand-rankings-list"></div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section">
+      <h2>Test Your Knowledge</h2>
+      <div id="quiz-mode-select">
+        <p class="section-desc">Choose a quiz mode to practice:</p>
+        <button class="quiz-mode-btn" data-mode="rank">Name That Hand</button>
+        <button class="quiz-mode-btn" data-mode="compare">Which Hand Wins?</button>
+      </div>
+      <div id="quiz-area" class="hidden">
+        <div id="quiz-score">Score: <span id="score-correct">0</span> / <span id="score-total">0</span></div>
+        <div id="quiz-question"></div>
+        <div id="quiz-cards"></div>
+        <div id="quiz-options"></div>
+        <div id="quiz-feedback" class="hidden"></div>
+        <button id="quiz-next" class="hidden">Next Question</button>
+        <button id="quiz-back">Back to Modes</button>
+      </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="rules" class="section">
+      <h2>Texas Hold'em Rules</h2>
+      <div class="rules-content">
+        <div class="rule-block">
+          <h3>Overview</h3>
+          <p>Texas Hold'em is the most popular form of poker. Each player is dealt 2 private cards ("hole cards"), and 5 community cards are dealt face-up on the table. You make the best 5-card hand using any combination of your 2 hole cards and the 5 community cards.</p>
+        </div>
+        <div class="rule-block">
+          <h3>The Deal</h3>
+          <p>One player is the "dealer" (marked by a button). The two players to the left post the <strong>small blind</strong> and <strong>big blind</strong> (forced bets). Each player receives 2 cards face down.</p>
+        </div>
+        <div class="rule-block">
+          <h3>Betting Rounds</h3>
+          <ol>
+            <li><strong>Pre-Flop:</strong> After seeing your hole cards, betting starts with the player left of the big blind. You can fold, call, or raise.</li>
+            <li><strong>The Flop:</strong> 3 community cards are dealt face up. Another round of betting.</li>
+            <li><strong>The Turn:</strong> A 4th community card is dealt. Another round of betting.</li>
+            <li><strong>The River:</strong> The 5th and final community card. Last round of betting.</li>
+          </ol>
+        </div>
+        <div class="rule-block">
+          <h3>The Showdown</h3>
+          <p>If two or more players remain after the final betting round, they reveal their hands. The player with the best 5-card hand wins the pot. If hands are equal, the pot is split.</p>
+        </div>
+        <div class="rule-block">
+          <h3>Player Actions</h3>
+          <ul>
+            <li><strong>Fold:</strong> Give up your hand and any bets you've made.</li>
+            <li><strong>Check:</strong> Pass the action (only if no bet has been made).</li>
+            <li><strong>Call:</strong> Match the current bet.</li>
+            <li><strong>Raise:</strong> Increase the current bet.</li>
+            <li><strong>All-In:</strong> Bet all your remaining chips.</li>
+          </ul>
+        </div>
+        <div class="rule-block">
+          <h3>Positions at the Table</h3>
+          <ul>
+            <li><strong>Button (Dealer):</strong> Best position - acts last after the flop.</li>
+            <li><strong>Small Blind:</strong> Posts half the minimum bet, sits left of the button.</li>
+            <li><strong>Big Blind:</strong> Posts the full minimum bet, sits left of the small blind.</li>
+            <li><strong>Early Position:</strong> Acts first - disadvantage since you have less information.</li>
+            <li><strong>Late Position:</strong> Acts last - advantage since you see others act first.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strategy Section -->
+    <section id="strategy" class="section">
+      <h2>Beginner Strategy Tips</h2>
+      <div class="strategy-content">
+        <div class="tip-card">
+          <h3>1. Starting Hand Selection</h3>
+          <p>Don't play every hand. Fold weak hands and wait for strong ones. As a beginner, stick to playing:</p>
+          <ul>
+            <li><strong>Premium:</strong> AA, KK, QQ, AK suited</li>
+            <li><strong>Strong:</strong> JJ, TT, AQ, AK, AJ suited</li>
+            <li><strong>Playable:</strong> 99-22, suited connectors (like 8-9 suited), suited aces</li>
+          </ul>
+        </div>
+        <div class="tip-card">
+          <h3>2. Position Matters</h3>
+          <p>Your seat relative to the dealer button is critical. Play tighter (fewer hands) in early position and looser (more hands) in late position. Being last to act gives you information about what others did.</p>
+        </div>
+        <div class="tip-card">
+          <h3>3. Pot Odds Basics</h3>
+          <p>Pot odds compare the cost of a call to the size of the pot. If the pot is $100 and you need to call $20, you're getting 5:1 odds. If your chance of winning is better than 1 in 6 (about 17%), it's a profitable call.</p>
+        </div>
+        <div class="tip-card">
+          <h3>4. Read the Board</h3>
+          <p>Always consider what hands are possible given the community cards. If there are 3 hearts on the board, someone might have a flush. If the board is paired, someone could have a full house.</p>
+        </div>
+        <div class="tip-card">
+          <h3>5. Bet Sizing</h3>
+          <p>Bet between 50-100% of the pot for value. Don't min-bet (betting the minimum) as it gives opponents cheap draws. Don't overbet without a reason either.</p>
+        </div>
+        <div class="tip-card">
+          <h3>6. Bankroll Management</h3>
+          <p>Never play with money you can't afford to lose. For cash games, have at least 20 buy-ins. For tournaments, have at least 50 buy-ins for your level.</p>
+        </div>
+        <div class="tip-card">
+          <h3>7. Pay Attention</h3>
+          <p>Watch your opponents even when you're not in a hand. Look for patterns: who plays too many hands, who only bets with strong hands, who bluffs frequently.</p>
+        </div>
+        <div class="tip-card">
+          <h3>8. Control Your Emotions</h3>
+          <p>"Tilt" is when frustration leads to bad decisions. If you're upset after a bad beat, take a break. Emotional play is losing play.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Poker Coach - A learning tool for Texas Hold'em beginners</p>
+  </footer>
+
+  <script src="cards.js"></script>
+  <script src="quiz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
